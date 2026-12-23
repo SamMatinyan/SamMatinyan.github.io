@@ -1,4 +1,4 @@
-Regrow Privacy Policy
+**Regrow Privacy Policy**
 Last updated: 22 December 2026
 
 Regrow is an iPhone and iPad app by Samvel Matinyan that helps you quit smoking and vaping. What you enter in Regrow stays on your device. There is no account, no advertising and no tracking, and we never receive your entries.
